@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test Page</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 16px; line-height: 1.5; }
+    button { padding: 6px 14px; cursor: pointer; }
+    #output { margin-top: 12px; color: #2563eb; }
+  </style>
+</head>
+<body>
+  <h1 id="title">Test Page</h1>
+  <p class="intro">This is a simple HTML page for testing.</p>
+
+  <form id="test-form">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" placeholder="Enter your name">
+    <button type="submit" id="submit-btn">Submit</button>
+  </form>
+
+  <p id="output"></p>
+
+  <ul id="item-list">
+    <li>Item 1</li>
+    <li>Item 2</li>
+    <li>Item 3</li>
+  </ul>
+
+  <a href="#" id="test-link">Test link</a>
+
+  <pre id="ascii-art">
+      /\_/\
+     ( o.o )   &lt; test passed?
+      &gt; ^ &lt;
+     /     \
+    (  | |  )
+     \_|_|_/
+  </pre>
+
+  <script>
+    document.getElementById('test-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      document.getElementById('output').textContent = name ? 'Hello, ' + name + '!' : 'Please enter a name.';
+    });
+  </script>
+</body>
+</html>
